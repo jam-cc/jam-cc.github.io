@@ -85,6 +85,7 @@
           <li>Industrial anomaly detection</li>
           <li>Multimodal LLMs &amp; RL</li>
           <li>Agentic inspection</li>
+          <li>Embodied &amp; active perception</li>
           <li>Generative vision &amp; 3D</li>
         </ul>
       </section>
@@ -101,9 +102,7 @@
       <section class="content-section about-section" id="about" aria-labelledby="about-title">
         <h2 id="about-title">About</h2>
         <p>I am a Ph.D. candidate in Computer Science at the <strong>Southern University of Science and Technology (SUSTech)</strong>, advised by <a href="https://faculty.sustech.edu.cn/?tagid=fengzheng&amp;iscss=1&amp;snapid=1&amp;orderby=date&amp;go=2&amp;lang=en" target="_blank" rel="noreferrer">Prof. Feng Zheng</a>.</p>
-        <p>My research focuses on industrial anomaly detection, multimodal large language models, and agentic systems. I aim to build inspection systems that can compare visual evidence, explain anomalies, and actively acquire useful observations. My work has received <strong>550+ citations</strong>, and the <a href="https://github.com/M-3LAB/awesome-industrial-anomaly-detection" target="_blank" rel="noreferrer">Awesome Industrial Anomaly Detection</a> repository I maintain has <strong>4k+ stars</strong>.</p>
-        <p>I received my M.Sc. in Computer Science from SUSTech in 2023 and my B.Sc. in Computer Science from Xi’an Jiaotong University in 2020, where I was advised by <a href="https://dfshan.github.io/" target="_blank" rel="noreferrer">Prof. Danfeng Shan</a>. I was awarded the <strong>National Scholarship for Doctoral Students</strong> in 2025.</p>
-        <p>From Oct. 2025 to Apr. 2026, I was a joint-training Ph.D. student at A*STAR IHPC–CFAR in Singapore, supervised by <a href="https://joeyzhouty.github.io/" target="_blank" rel="noreferrer">Joey Tianyi Zhou</a>. Before that, I spent nearly four years as a research intern at Tencent YouTu Lab (2022–2025), and earlier interned at Huawei on continual and federated learning.</p>
+        <p>My research focuses on industrial anomaly detection, multimodal large language models, and agentic systems. I aim to build inspection systems that can compare visual evidence, explain anomalies, and actively acquire useful observations. My work has received <strong>700+ citations</strong>, and my open-source repositories, including the <a href="https://github.com/M-3LAB/awesome-industrial-anomaly-detection" target="_blank" rel="noreferrer">Awesome Industrial Anomaly Detection</a> list I maintain, have received <strong>4k+ GitHub stars</strong> in total.</p>
       </section>
 
       <section class="content-section" id="news" aria-labelledby="news-title">
@@ -366,8 +365,9 @@
   </main>
 
   <footer class="container site-footer">
-    <p>© 2026 Xi Jiang</p>
+    <p>© <span id="copyright-year">2026</span> Xi Jiang</p>
     <p>Shenzhen, China</p>
   </footer>
+  <script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
